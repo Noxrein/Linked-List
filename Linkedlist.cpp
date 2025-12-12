@@ -1,5 +1,4 @@
 #include <iostream>
-
 using namespace std;
 
 //Declare Node
@@ -47,31 +46,22 @@ void deleteItem(){
 }
 
 int main(){
-
     display();    
     insertNode(10);
-
     display();
     insertNode(20);
-
     display();
     insertNode(30);
-
     display();
     insertNode(40);
-
     display();
     insertNode(50);
-
     display();
     deleteItem();
-
     display();
     deleteItem();
-
     display();
     deleteItem();
-
     display();
     return 0;
 }

@@ -45,4 +45,3 @@ delete_item(); display()
 delete_item(); display()
 delete_item(); display()
 
-display()
